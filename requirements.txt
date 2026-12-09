@@ -1,0 +1,8 @@
+scapy
+streamlit
+pandas
+numpy
+matplotlib
+cryptography
+pillow
+psutil
